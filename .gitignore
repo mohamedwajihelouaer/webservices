@@ -1,1 +1,62 @@
 /.metadata/
+# --- Compiled Java & Archives ---
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.log
+hs_err_pid*
+
+# --- Build Tools ---
+# Maven (applies to every project's target/ folder)
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Gradle
+.gradle/
+build/
+out/
+
+# --- IDEs & Editors ---
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse (common for JAX-WS / WSDL / Tomcat projects)
+.settings/
+.classpath
+.project
+.metadata/
+Servers/
+RemoteSystemsTempFiles/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+
+# --- Application Servers / Runtime ---
+# Tomcat / WildFly / GlassFish temp & deploy folders if inside workspace
+work/
+temp/
+logs/
+*.pid
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+xliicPersistentTagsState.json
