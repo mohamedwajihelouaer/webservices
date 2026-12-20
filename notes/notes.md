@@ -573,7 +573,7 @@ public class AuditInterceptor extends AbstractPhaseInterceptor<Message> {
 - Deployment: WAR with `WEB-INF/sun-jaxws.xml` and `WSServlet` (not portable), or `Endpoint.publish`.
 - CXF equivalents: `wsimport` ≈ `wsdl2java`, `wsgen` ≈ `java2ws`.
 
-## IntelliJ IDEA Support
+<!-- ## IntelliJ IDEA Support
 
 - Requires IntelliJ IDEA **Ultimate** and the plugin **Jakarta EE: Web Services (JAX-WS)**.
 - New project: File | New | Project → Jakarta EE → dependency "XML Web Services (JAX-WS)".
@@ -586,7 +586,7 @@ public class AuditInterceptor extends AbstractPhaseInterceptor<Message> {
   - Options: output path, package prefix, package-level annotations (`package-info.java`), external binding file.
 - Java → XSD (schemagen): open the class, then the "Generate XML Schema From Java Using JAXB" action.
 - Tools | XML WebServices and WSDL | Monitor SOAP Messages → for Apache Axis services.
-- Community edition: use the Maven plugins and an external tester (SoapUI, Postman).
+- Community edition: use the Maven plugins and an external tester (SoapUI, Postman). -->
 
 ## javax vs jakarta
 
