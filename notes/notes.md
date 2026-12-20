@@ -626,7 +626,7 @@ public class AuditInterceptor extends AbstractPhaseInterceptor<Message> {
 - [jaxbxjc/](../jaxbxjc/) → XJC with `maven-jaxb2-plugin` (`Patient.xsd`, `Employee.xsd`, `global.xjb`).
 - [apache-cfx/soap-service/](../apache-cfx/soap-service/) → Spring Boot starter project with `cxf-spring-boot-starter-jaxws`.
 
-## Sources
+<!-- ## Sources
 
 - [GeeksforGeeks – Java Web Services](https://www.geeksforgeeks.org/java/java-web-services/)
 - [JetBrains – Java EE / Jakarta EE in IntelliJ IDEA](https://www.jetbrains.com/help/idea/java-ee.html)
@@ -641,4 +641,4 @@ public class AuditInterceptor extends AbstractPhaseInterceptor<Message> {
   - [JAX-WS Configuration](https://cxf.apache.org/docs/jax-ws-configuration.html), [Servlet Transport](https://cxf.apache.org/docs/servlet-transport.html), [Spring Boot](https://cxf.apache.org/docs/springboot.html)
   - [Architecture](https://cxf.apache.org/docs/cxf-architecture.html), [Interceptors](https://cxf.apache.org/docs/interceptors.html), [Features](https://cxf.apache.org/docs/features.html), [Downloads](https://cxf.apache.org/download.html)
 - [JEP 320 – Remove the Java EE and CORBA Modules](https://openjdk.org/jeps/320)
-- [jaxb-tools (jaxb-maven-plugin)](https://github.com/highsource/jaxb-tools)
+- [jaxb-tools (jaxb-maven-plugin)](https://github.com/highsource/jaxb-tools) -->
